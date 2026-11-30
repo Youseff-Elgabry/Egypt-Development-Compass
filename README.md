@@ -2,11 +2,9 @@
 
 A comprehensive multi-page analytical Power BI dashboard tracking Egypt’s macro-economic, health, and demographic development indicators compared with Arab peers and global benchmarks.
 
-Built during my journey in the **Digital Egypt Pioneers Initiative (DEPI)** under the supervision and guidance of our instructor **Maged Magdy**.
-
 ## 📊 Project Overview
 
-This project pulls socio-economic data directly from the **World Bank API (`api.worldbank.org/v2`)** covering **10 core indicators** from **2000 to 2023**, cleaned and filtered in **Power Query** and structured into a **Star Schema** (`Fact_Indicators` connected to `Dim_Country`, `Dim_Indicator`, and `Dim_Year`) with custom **DAX** measures.
+This project pulls socio-economic data directly from the **World Bank API** covering **10 core indicators** from **2000 to 2023**, cleaned and filtered in **Power Query** and structured into a **Star Schema** (`Fact_Indicators` connected to `Dim_Country`, `Dim_Indicator`, and `Dim_Year`) with custom **DAX** measures.
 
 ### Key Metrics Covered:
 - **GDP Egypt:** $3,457
