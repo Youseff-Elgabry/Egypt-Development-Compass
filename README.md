@@ -23,13 +23,13 @@ This project pulls socio-economic data directly from the **World Bank API (`api.
 ## 📸 Dashboard Preview
 
 ### Background & Architecture
-![Background](./images/Egypt%20Development%20Compass(Background).jpg)
+![Background](./images/Egypt%20Development%20Compass(Background).png)
 
 ### Page 1: Overview & Benchmarks
-![Page 1](./images/Egypt%20Development%20Compass(Page1).jpg)
+![Page 1](./images/Egypt%20Development%20Compass(Page1).png)
 
 ### Page 2: Health & Demography
-![Page 2](./images/Egypt%20Development%20Compass(Page2).jpg)
+![Page 2](./images/Egypt%20Development%20Compass(Page2).png)
 
 ### Page 3: Economy & Scorecard
-![Page 3](./images/Egypt%20Development%20Compass(Page3).jpg)
+![Page 3](./images/Egypt%20Development%20Compass(Page3).png)
